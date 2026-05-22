@@ -1,0 +1,43 @@
+# Secrets - NEVER commit (examples are allowed)
+**/.env
+!**/.env.example
+*.pem
+*.key
+
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# Node / frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local data & state
+backend/*.db
+backend/*.db-journal
+backend/*.bak-*
+backend/imap_scanned_uids.txt
+
+# ML artifacts (train locally; optional to share via release/LFS)
+backend/*.pkl
+backend/*.pt
+backend/dataset/
+!backend/dataset/.gitkeep
+
+# Large / generated
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Cursor / local assets (optional)
+assets/

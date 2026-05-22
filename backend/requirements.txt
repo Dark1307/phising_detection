@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+transformers
+xgboost
+scikit-learn
+torch
+torchvision
+pyzbar
+opencv-python-headless
+numpy
+Pillow
+PyMuPDF
+python-docx
+shap
+python-multipart
